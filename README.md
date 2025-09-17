@@ -1,8 +1,14 @@
 Hello! My name is Polina Smirnova.
 ---
-💻 Now I'm currently a system administrator (IT consultant) at the District Court: Windows Server 2003/2008/2008R2/2012R2/2019;
 
-📓 I’m currently self-learning (and not only) to become a Data Analyst / Data Engineer.
+**Professional experience:** 
+Head of the Marketplace Analytics Department at Relief Center LLC, managing a team of 8 employees.
+
+**Transfer to a large company:** Joined Sberbank Technologies JSC to improve her skills and immerse herself in analytics.
+
+**Freelance:** I'm currently working on freelance projects. 
+
+**Professional skills development:** I am constantly improving, actively studying Python libraries for data analysis, increasing my expertise in this field.
 
 🚀 Main Stack:
 ---
